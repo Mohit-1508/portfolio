@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- <head> contains metadata, title, and external CSS link -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Mohit Singh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Skip link improves accessibility by allowing keyboard users to jump directly to the main content -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- <header> is used for introductory content such as name, profile image, tagline, and brief introduction -->
+  <header class="site-header" id="top">
+    <div class="container header-grid">
+      <div class="profile">
+        <!-- Profile image representing the website owner -->
+        <img src="profile.jpg" alt="Profile photo of Mohit Singh" class="profile-img" />
+      </div>
+
+      <div class="intro">
+        <h1>Mohit Singh</h1>
+        <p class="tagline">Transforming ideas into interactive web applications</p>
+        <p class="subtitle">
+          I am currently pursuing a B.Tech in Computer Science and Engineering from NIT Uttarakhand, with interests in web development, software, and AI.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn" href="#contact">Contact Me</a>
+          <a class="btn btn-ghost" href="#projects">View Projects</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- <nav> is used to provide navigation links to different sections of the webpage -->
+  <nav class="site-nav" aria-label="Primary Navigation">
+    <div class="container nav-row">
+      <a class="brand" href="#top">Portfolio</a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- <main> contains the primary and unique content of the webpage -->
+  <main id="main" class="container main-layout">
+
+    <!-- <aside> is used for related side information such as quick personal details -->
+    <aside class="sidebar" aria-label="Quick Information">
+      <h2>Quick Info</h2>
+      <ul class="quick-list">
+        <li><strong>Location:</strong> Naruko Kee Dhani, Bhaiya Kalan, Makrana, Nagaur, Rajasthan – 341504</li>
+        <li><strong>Email:</strong> mohitsingh77738@gmail.com</li>
+        <li><strong>Phone:</strong> +91-6377781179</li>
+        <li><strong>Focus:</strong> HTML, CSS, Python, Web & AI</li>
+      </ul>
+
+      <div class="card">
+        <h3>Career Goal</h3>
+        <p>
+          To become successful in the software and AI sector by working on impactful real-world projects.
+        </p>
+      </div>
+    </aside>
+
+    <div class="content">
+      <!-- <section> groups related content; this section introduces the user -->
+      <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+          Hi, I’m <strong>Mohit Singh</strong>. I’m currently pursuing a B.Tech in Computer Science and Engineering from NIT Uttarakhand.
+          I am interested in web development, software engineering, and artificial intelligence. I enjoy building interactive web applications
+          and improving my skills to grow in the software and AI sector.
+        </p>
+      </section>
+
+      <!-- <section> for academic and educational information -->
+      <section id="education" class="section">
+        <h2>Education</h2>
+
+        <div class="card">
+          <h3>B.Tech – Computer Science & Engineering</h3>
+          <p class="muted">National Institute of Technology, Uttarakhand • 2022 – 2026 (4th Year)</p>
+          <ul>
+            <li>Relevant Subjects: Software Engineering, Computer Networks, DBMS</li>
+            <li>Focus Areas: Web Development, Software, Artificial Intelligence</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Senior Secondary (12th)</h3>
+          <p class="muted">Kota Career Science Education Center, Kuchaman City • 2022</p>
+          <ul>
+            <li>Board: RBSE</li>
+            <li>Stream: Science</li>
+          </ul>
+          </div>
+      </section>
+
+      <!-- <section> for listing technical and soft skills -->
+      <section id="skills" class="section">
+        <h2>Skills</h2>
+
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Technical Skills</h3>
+            <ul class="chips">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Python</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Soft Skills</h3>
+            <ul class="chips">
+              <li>Teamwork</li>
+              <li>Problem Solving</li>
+              <li>Communication</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section> that groups all project-related content -->
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+        <p class="muted">At least two projects using the <code>&lt;article&gt;</code> tag:</p>
+
+        <!-- <article> represents an independent project with complete information -->
+        <article class="project card">
+          <h3>Project 1: Farm Management System</h3>
+          <p class="muted">E-commerce Website • Login • Online Payment</p>
+          <p>
+            An e-commerce website designed for farmers to sell their products directly to customers.
+            It includes user login, online payment, and multiple transaction methods for a smooth buying experience.
+          </p>
+          <ul>
+            <li>Farmer-to-customer product selling</li>
+            <li>Login system for users</li>
+            <li>Online payment and other methods</li>
+          </ul>
+        </article>
+
+        <!-- <article> used again to describe another independent project -->
+        <article class="project card">
+          <h3>Project 2: Portfolio Website (Semantic HTML)</h3>
+          <p class="muted">HTML5 Semantic Tags • External CSS</p>
+          <p>
+            A personal portfolio website using semantic tags like header, nav, main, section, article, aside, and footer
+            to present education, skills, and projects in a clean structure.
+          </p>
+          <ul>
+            <li>Semantic structure for readability</li>
+            <li>Modern UI with cards and spacing</li>
+            <li>Easy navigation and clean layout</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- <section> containing contact details for communication -->
+      <section id="contact" class="section">
+        <h2>Contact Information</h2>
+
+        <div class="card">
+          <p><strong>Email:</strong> <a href="mailto:mohitsingh77738@gmail.com">mohitsingh77738@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+916377781179">+91-6377781179</a></p>
+
+          <div class="social">
+            <a href="https://www.linkedin.com/in/mohit-singh-a73959268" class="social-link" target="_blank" aria-label="Open LinkedIn profile">LinkedIn</a>
+            <a href="#" class="social-link" aria-label="Open GitHub profile">GitHub</a>
+            <a href="#" class="social-link" aria-label="Open Instagram profile">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- <footer> contains closing information such as copyright and back-to-top link -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> Mohit Singh. All rights reserved.</p>
+      <a class="link" href="#top">Back to top</a>
+    </div>
+
+    <!-- JavaScript used only to display the current year automatically -->
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
